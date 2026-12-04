@@ -9,7 +9,6 @@ Noviembre: 18, 25 y 30. Diciembre: 20 publicaciones (2 días sí, 1 no): 2,3,5,6
 
 | Fecha | Tema |
 |---|---|
-| 2026-12-05 | Pathfinding con A*: cómo los enemigos encuentran el camino |
 | 2026-12-06 | Qué es una API (con la analogía del restaurante) |
 | 2026-12-08 | Temperature en los modelos de IA: creatividad vs precisión |
 | 2026-12-09 | Object pooling: reutilizar objetos para no bajar los FPS |
@@ -51,3 +50,4 @@ Noviembre: 18, 25 y 30. Diciembre: 20 publicaciones (2 días sí, 1 no): 2,3,5,6
 - 2026-11-30 · z-index: por qué no funciona (position y contextos de apilamiento) · `21_z_index/` · IG + TikTok (JPG, música) · programado 2026-11-30 10:00 (creado el 28/11)
 - 2026-12-02 · Contraste de color en web: la regla de 4.5:1 · `22_contraste_color/` · IG + TikTok (JPG, música) · programado 2026-12-02 10:00 (creado el 30/11)
 - 2026-12-03 · Qué es RAG: darle tus documentos a la IA · `23_rag_documentos/` · IG + TikTok (JPG, música) · programado 2026-12-03 10:00 (creado el 01/12)
+- 2026-12-05 · Pathfinding con A*: cómo los enemigos encuentran el camino · `24_pathfinding_astar/` · IG + TikTok (JPG, música) · programado 2026-12-05 10:00 (creado el 04/12)
