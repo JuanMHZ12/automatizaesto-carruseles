@@ -10,7 +10,6 @@ Noviembre: 18, 25 y 30. Diciembre: 20 publicaciones (2 días sí, 1 no): 2,3,5,6
 | Fecha | Tema |
 |---|---|
 | 2026-12-06 | Qué es una API (con la analogía del restaurante) · carrusel LISTO en `25_que_es_api/`, SIN PROGRAMAR (la tarea corrió el 06/12 a las 22:52, las 10:00 ya habían pasado; falta elegir nueva fecha) |
-| 2026-12-08 | Temperature en los modelos de IA: creatividad vs precisión |
 | 2026-12-09 | Object pooling: reutilizar objetos para no bajar los FPS |
 | 2026-12-11 | Jerarquía visual en diseño web: tamaño, contraste y espacio |
 | 2026-12-12 | Fine-tuning vs prompt: cuándo usar cada uno |
@@ -51,3 +50,4 @@ Noviembre: 18, 25 y 30. Diciembre: 20 publicaciones (2 días sí, 1 no): 2,3,5,6
 - 2026-12-02 · Contraste de color en web: la regla de 4.5:1 · `22_contraste_color/` · IG + TikTok (JPG, música) · programado 2026-12-02 10:00 (creado el 30/11)
 - 2026-12-03 · Qué es RAG: darle tus documentos a la IA · `23_rag_documentos/` · IG + TikTok (JPG, música) · programado 2026-12-03 10:00 (creado el 01/12)
 - 2026-12-05 · Pathfinding con A*: cómo los enemigos encuentran el camino · `24_pathfinding_astar/` · IG + TikTok (JPG, música) · programado 2026-12-05 10:00 (creado el 04/12)
+- 2026-12-08 · Temperature en los modelos de IA: creatividad vs precisión · `26_temperature_ia/` · IG + TikTok (JPG, música) · programado 2026-12-08 10:00 (creado el 07/12)
