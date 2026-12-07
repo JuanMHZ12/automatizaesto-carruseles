@@ -9,7 +9,7 @@ Noviembre: 18, 25 y 30. Diciembre: 20 publicaciones (2 días sí, 1 no): 2,3,5,6
 
 | Fecha | Tema |
 |---|---|
-| 2026-12-06 | Qué es una API (con la analogía del restaurante) |
+| 2026-12-06 | Qué es una API (con la analogía del restaurante) · carrusel LISTO en `25_que_es_api/`, SIN PROGRAMAR (la tarea corrió el 06/12 a las 22:52, las 10:00 ya habían pasado; falta elegir nueva fecha) |
 | 2026-12-08 | Temperature en los modelos de IA: creatividad vs precisión |
 | 2026-12-09 | Object pooling: reutilizar objetos para no bajar los FPS |
 | 2026-12-11 | Jerarquía visual en diseño web: tamaño, contraste y espacio |
