@@ -10,7 +10,7 @@ Noviembre: 18, 25 y 30. Diciembre: 20 publicaciones (2 días sí, 1 no): 2,3,5,6
 | Fecha | Tema |
 |---|---|
 | 2026-12-06 | Qué es una API (con la analogía del restaurante) · carrusel LISTO en `25_que_es_api/`, SIN PROGRAMAR (la tarea corrió el 06/12 a las 22:52, las 10:00 ya habían pasado; falta elegir nueva fecha) |
-| 2026-12-09 | Object pooling: reutilizar objetos para no bajar los FPS |
+| 2026-12-09 | Object pooling: reutilizar objetos para no bajar los FPS · carrusel LISTO en `27_object_pooling/`, SIN PROGRAMAR (la tarea corrió el 09/12 a las 20:26, las 10:00 ya habían pasado; falta elegir nueva fecha) |
 | 2026-12-11 | Jerarquía visual en diseño web: tamaño, contraste y espacio |
 | 2026-12-12 | Fine-tuning vs prompt: cuándo usar cada uno |
 | 2026-12-14 | 3 causas de una web lenta (imágenes, scripts, fuentes) |
