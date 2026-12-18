@@ -16,7 +16,7 @@ Noviembre: 18, 25 y 30. Diciembre: 20 publicaciones (2 días sí, 1 no): 2,3,5,6
 | 2026-12-14 | 3 causas de una web lenta (imágenes, scripts, fuentes) |
 | 2026-12-15 | Máquinas de estados: el cerebro simple de los enemigos |
 | 2026-12-17 | Qué es un embedding: cómo la IA entiende el significado · carrusel LISTO en `28_embeddings/`, SIN PROGRAMAR (la tarea corrió el 17/12 a las 18:15, las 10:00 ya habían pasado; falta elegir nueva fecha) |
-| 2026-12-18 | Variables CSS: modo claro y oscuro con custom properties |
+| 2026-12-18 | Variables CSS: modo claro y oscuro con custom properties · carrusel LISTO en `29_variables_css/`, SIN PROGRAMAR (la tarea corrió el 18/12 a las 11:53, las 10:00 ya habían pasado; falta elegir nueva fecha) |
 | 2026-12-20 | Wave Function Collapse: niveles que se generan solos |
 | 2026-12-21 | IA multimodal: texto, imagen y audio en un mismo modelo |
 | 2026-12-23 | Accesibilidad web: alt text y navegar solo con teclado |
