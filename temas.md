@@ -17,7 +17,6 @@ Noviembre: 18, 25 y 30. Diciembre: 20 publicaciones (2 días sí, 1 no): 2,3,5,6
 | 2026-12-15 | Máquinas de estados: el cerebro simple de los enemigos |
 | 2026-12-17 | Qué es un embedding: cómo la IA entiende el significado · carrusel LISTO en `28_embeddings/`, SIN PROGRAMAR (la tarea corrió el 17/12 a las 18:15, las 10:00 ya habían pasado; falta elegir nueva fecha) |
 | 2026-12-18 | Variables CSS: modo claro y oscuro con custom properties · carrusel LISTO en `29_variables_css/`, SIN PROGRAMAR (la tarea corrió el 18/12 a las 11:53, las 10:00 ya habían pasado; falta elegir nueva fecha) |
-| 2026-12-20 | Wave Function Collapse: niveles que se generan solos |
 | 2026-12-21 | IA multimodal: texto, imagen y audio en un mismo modelo |
 | 2026-12-23 | Accesibilidad web: alt text y navegar solo con teclado |
 | 2026-12-24 | Level design: guiar al jugador con luz y color |
@@ -51,3 +50,4 @@ Noviembre: 18, 25 y 30. Diciembre: 20 publicaciones (2 días sí, 1 no): 2,3,5,6
 - 2026-12-03 · Qué es RAG: darle tus documentos a la IA · `23_rag_documentos/` · IG + TikTok (JPG, música) · programado 2026-12-03 10:00 (creado el 01/12)
 - 2026-12-05 · Pathfinding con A*: cómo los enemigos encuentran el camino · `24_pathfinding_astar/` · IG + TikTok (JPG, música) · programado 2026-12-05 10:00 (creado el 04/12)
 - 2026-12-08 · Temperature en los modelos de IA: creatividad vs precisión · `26_temperature_ia/` · IG + TikTok (JPG, música) · programado 2026-12-08 10:00 (creado el 07/12)
+- 2026-12-20 · Wave Function Collapse: niveles que se generan solos · `30_wave_function_collapse/` · IG + TikTok (JPG, música) · programado 2026-12-20 10:00 (creado el 19/12)
