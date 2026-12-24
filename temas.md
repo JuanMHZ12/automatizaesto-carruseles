@@ -18,7 +18,7 @@ Noviembre: 18, 25 y 30. Diciembre: 20 publicaciones (2 días sí, 1 no): 2,3,5,6
 | 2026-12-17 | Qué es un embedding: cómo la IA entiende el significado · carrusel LISTO en `28_embeddings/`, SIN PROGRAMAR (la tarea corrió el 17/12 a las 18:15, las 10:00 ya habían pasado; falta elegir nueva fecha) |
 | 2026-12-18 | Variables CSS: modo claro y oscuro con custom properties · carrusel LISTO en `29_variables_css/`, SIN PROGRAMAR (la tarea corrió el 18/12 a las 11:53, las 10:00 ya habían pasado; falta elegir nueva fecha) |
 | 2026-12-23 | Accesibilidad web: alt text y navegar solo con teclado · carrusel LISTO en `32_accesibilidad_web/`, SIN PROGRAMAR (la tarea corrió el 23/12 a las 22:11, las 10:00 ya habían pasado; falta elegir nueva fecha) |
-| 2026-12-24 | Level design: guiar al jugador con luz y color |
+| 2026-12-24 | Level design: guiar al jugador con luz y color · carrusel LISTO en `33_level_design_luz_color/`, SIN PROGRAMAR (la tarea corrió el 24/12 a las 13:19, las 10:00 ya habían pasado; falta elegir nueva fecha) |
 | 2026-12-26 | Regex en 5 minutos |
 | 2026-12-27 | Modelos de difusión: cómo se generan imágenes con IA |
 | 2026-12-29 | Debugging: el patito de goma funciona |
