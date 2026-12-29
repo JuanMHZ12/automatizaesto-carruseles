@@ -21,7 +21,6 @@ Noviembre: 18, 25 y 30. Diciembre: 20 publicaciones (2 días sí, 1 no): 2,3,5,6
 | 2026-12-24 | Level design: guiar al jugador con luz y color · carrusel LISTO en `33_level_design_luz_color/`, SIN PROGRAMAR (la tarea corrió el 24/12 a las 13:19, las 10:00 ya habían pasado; falta elegir nueva fecha) |
 | 2026-12-26 | Regex en 5 minutos |
 | 2026-12-27 | Modelos de difusión: cómo se generan imágenes con IA · carrusel LISTO en `34_modelos_difusion/`, SIN PROGRAMAR (la tarea corrió el 27/12 a las 20:38, las 10:00 ya habían pasado; falta elegir nueva fecha) |
-| 2026-12-29 | Debugging: el patito de goma funciona |
 | 2026-12-30 | 5 atajos de VS Code que ahorran horas |
 
 ## Publicados
@@ -51,3 +50,4 @@ Noviembre: 18, 25 y 30. Diciembre: 20 publicaciones (2 días sí, 1 no): 2,3,5,6
 - 2026-12-08 · Temperature en los modelos de IA: creatividad vs precisión · `26_temperature_ia/` · IG + TikTok (JPG, música) · programado 2026-12-08 10:00 (creado el 07/12)
 - 2026-12-20 · Wave Function Collapse: niveles que se generan solos · `30_wave_function_collapse/` · IG + TikTok (JPG, música) · programado 2026-12-20 10:00 (creado el 19/12)
 - 2026-12-21 · IA multimodal: texto, imagen y audio en un mismo modelo · `31_ia_multimodal/` · IG + TikTok (JPG, música) · programado 2026-12-21 10:00 (creado el 20/12)
+- 2026-12-29 · Debugging: el patito de goma funciona · `35_patito_de_goma/` · IG + TikTok (JPG, música) · programado 2026-12-29 10:00 (creado el 28/12)
